@@ -1,0 +1,837 @@
+/* CSS Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: #fafafa;
+}
+
+/* Professional header with minimal design */
+header {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  padding: 3rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  font-weight: 400;
+}
+
+/* Clean minimalist navigation */
+nav {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: block;
+  color: #666;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  transition: color 0.2s ease;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #1a1a1a;
+}
+
+nav ul li a.active {
+  color: #1a1a1a;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+/* Main Content Styles */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+
+section h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+section p {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+  color: #4a4a4a;
+  font-size: 1.0625rem;
+}
+
+.lead {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #333;
+  max-width: 800px;
+}
+
+/* Added home gallery styles for 2 images */
+.home-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.gallery-item {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery-item figcaption {
+  padding: 1rem;
+  text-align: center;
+  color: #666;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Home page featured work section */
+.intro {
+  padding: 2rem 0;
+}
+
+.featured-work {
+  padding: 3rem 0;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.work-item {
+  background-color: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.work-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.work-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.work-item figcaption {
+  padding: 1.5rem;
+}
+
+.work-item h3 {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem 0;
+  color: #1a1a1a;
+}
+
+.work-item p {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0;
+}
+
+.philosophy {
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Projects page with professional button styling */
+.projects-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.project-showcase {
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.project-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.video-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.project-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.project-btn {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 1.5rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  display: block;
+  text-align: center;
+}
+
+.project-btn:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-btn:active {
+  transform: translateY(0);
+}
+
+.video-btn {
+  background-color: #4a4a4a;
+  grid-column: span 2;
+}
+
+.video-btn:hover {
+  background-color: #666;
+}
+
+.project-radio:checked + .project-buttons .project-btn {
+  background-color: #4a4a4a;
+  box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.1);
+}
+
+#project1:checked ~ .project-buttons label[for="project1"],
+#project2:checked ~ .project-buttons label[for="project2"],
+#project3:checked ~ .project-buttons label[for="project3"],
+#project4:checked ~ .project-buttons label[for="project4"] {
+  background-color: #4a4a4a;
+  box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.1);
+}
+
+.video-demo {
+  display: none;
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 4px;
+  margin-top: 2rem;
+  border: 2px solid #1a1a1a;
+  animation: fadeIn 0.3s ease;
+}
+
+#video-toggle:checked ~ .video-demo {
+  display: block;
+}
+
+.video-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.video-header h3 {
+  margin: 0;
+  color: #1a1a1a;
+  font-size: 1.5rem;
+}
+
+.close-btn {
+  font-size: 2rem;
+  color: #666;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.2s ease;
+  background: none;
+  border: none;
+  padding: 0;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  color: #1a1a1a;
+}
+
+.video-container {
+  text-align: center;
+}
+
+.video-container video {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 1rem;
+}
+
+.video-container p {
+  color: #4a4a4a;
+  margin: 1rem 0 0;
+  line-height: 1.7;
+}
+
+.project-detail {
+  display: none;
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 4px;
+  margin-top: 2rem;
+  border-left: 4px solid #1a1a1a;
+  animation: fadeIn 0.3s ease;
+}
+
+#project1:checked ~ #detail1,
+#project2:checked ~ #detail2,
+#project3:checked ~ #detail3,
+#project4:checked ~ #detail4 {
+  display: block;
+}
+
+.project-detail h3 {
+  margin-top: 0;
+  color: #1a1a1a;
+  font-size: 1.5rem;
+}
+
+.project-detail p {
+  color: #4a4a4a;
+  margin: 0;
+  line-height: 1.7;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contact page with clean image and link styling */
+.contact-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Added contact form styles */
+.contact-form-container {
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  margin: 3rem 0;
+  text-align: left;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+/* Added form-row styling to display first/last name side by side */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.form-row .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.875rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1a1a1a;
+  box-shadow: 0 0 0 3px rgba(26, 26, 26, 0.1);
+  background-color: #ffffff;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.clickable-image {
+  margin: 3rem 0;
+}
+
+.clickable-image a {
+  display: block;
+}
+
+.clickable-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.clickable-image img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.clickable-image figcaption {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Added portfolio links container and text link styling */
+.portfolio-links {
+  margin-top: 3rem;
+}
+
+.text-link-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.portfolio-link {
+  display: inline-block;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 1rem 2.5rem;
+  border: 2px solid #1a1a1a;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+}
+
+.portfolio-link:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-link:active {
+  transform: translateY(0);
+}
+
+.contact-cta {
+  margin-top: 2rem;
+}
+
+.text-link a {
+  display: inline-block;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 1rem 2rem;
+  border: 2px solid #1a1a1a;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-size: 1rem;
+}
+
+.text-link a:hover {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* About page content styling */
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 3rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.skills-list {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+.skills-list li {
+  padding: 0.75rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: #4a4a4a;
+  line-height: 1.6;
+}
+
+.skills-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Skills page grid layout */
+.skills-section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skills-section > p {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.skill-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.25rem;
+  color: #1a1a1a;
+}
+
+.skill-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* Video Demo page styles */
+.video-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.video-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.video-player {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.video-player video {
+  width: 100%;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 1.5rem;
+  background-color: #000;
+}
+
+.video-description {
+  padding: 1rem 0;
+}
+
+.video-description h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #1a1a1a;
+}
+
+.video-description p {
+  margin: 0;
+  color: #4a4a4a;
+  line-height: 1.7;
+}
+
+/* Professional minimal footer */
+footer {
+  background-color: #ffffff;
+  color: #666;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 4rem;
+  border-top: 1px solid #e0e0e0;
+  font-size: 0.875rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+/* Responsive Design - Mobile First Approach */
+@media (max-width: 768px) {
+  header {
+    padding: 2rem 1rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li a {
+    padding: 0.75rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+  }
+
+  main {
+    padding: 2rem 1rem;
+  }
+
+  section h2 {
+    font-size: 1.75rem;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-gallery {
+    /* Added responsive style for home-gallery */
+    grid-template-columns: 1fr;
+  }
+
+  .project-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .video-btn {
+    grid-column: span 1;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophy,
+  .about-content,
+  .project-showcase {
+    padding: 2rem 1.5rem;
+  }
+
+  /* Added responsive styling for contact form */
+  .contact-form-container {
+    padding: 2rem 1.5rem;
+  }
+
+  /* Stack form-row fields vertically on mobile */
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-link {
+    /* Added responsive style for portfolio-link */
+    padding: 1rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.75rem;
+  }
+
+  main {
+    padding: 1.5rem 1rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .lead {
+    font-size: 1.125rem;
+  }
+
+  .project-btn {
+    padding: 1.25rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  .philosophy,
+  .about-content,
+  .project-showcase {
+    padding: 1.5rem 1rem;
+  }
+
+  /* Added mobile responsive styling for contact form */
+  .contact-form-container {
+    padding: 1.5rem 1rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.95rem;
+  }
+
+  .submit-btn {
+    padding: 0.875rem 2rem;
+  }
+}
+
+
+
+
+
+
+
+
